@@ -13,7 +13,7 @@
 <h1><a href="https://github.com/yeojinhub/sistJava/wiki/%F0%9F%8E%AF-%EA%B8%B0%EB%8A%A5">🎯 기능</a></h1>
 
 <details>
-<summary><a href="">🔍 day0113 예제 상세보기</a></summary>
+<summary><a href="https://github.com/yeojinhub/sistJava/wiki/%F0%9F%94%8D-day0113-%EC%98%88%EC%A0%9C-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0">🔍 day0113 예제 상세보기</a></summary>
 
 - Hello.java  
 - ConsolePrint.java  
@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary><a href="">🔍 day0114 예제 상세보기</a></summary>
+<summary>[[🔍 day0114 예제 상세보기]]</summary>
 
 - Casting.java  
 - Constant.java  
