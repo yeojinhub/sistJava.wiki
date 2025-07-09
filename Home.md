@@ -1,4 +1,4 @@
-# Welcome to the sistJava Wiki!
+# 🏠 Welcome to the sistJava Wiki!
 <a id="목차"></a>
 [🐈‍⬛ GitHub Repo 바로가기](https://github.com/yeojinhub/sistJava)
 
