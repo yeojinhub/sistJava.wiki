@@ -1,4 +1,4 @@
-<h1>[[🏠 Home]]</h1>
+<h1><a href="https://github.com/yeojinhub/sistJava/wiki/">🏠 Home</a></h1>
   <details>
     <summary>
     프로젝트 소개
@@ -42,5 +42,17 @@
 - Operator3.java  
 - Radix.java  
 - UseWrapperClass.java  
+
+</details>
+
+<details>
+<summary>[[🔍 day0116 예제 상세보기]]</summary>
+
+- Exam0116.java
+- Hello1.java
+- Operator4.java
+- Operator5.java
+-  Operator6.java
+- Test.java  
 
 </details>
